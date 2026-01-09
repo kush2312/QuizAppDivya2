@@ -1,0 +1,2800 @@
+[
+  {
+    "question": "The species of this family of DNA-containing viruses cause acute respiratory viral infections (ARVI):",
+    "options": [
+      "adenoviruses",
+      "picornaviruses",
+      "rhabdoviruses",
+      "hepadnaviruses"
+    ],
+    "correct": "adenoviruses"
+  },
+  {
+    "question": "Which one is a rapid test used for the laboratory diagnosis of acute respiratory viral infections (ARVI)?",
+    "options": [
+      "immunofluorescence assay",
+      "hemagglutination assay",
+      "agglutination assay",
+      "precipitation test"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "Which medicinal drugs are used to treat acute respiratory viral infections (ARVI)?",
+    "options": [
+      "interferons",
+      "antibiotics",
+      "bacteriophages",
+      "eubiotics"
+    ],
+    "correct": "interferons"
+  },
+  {
+    "question": "Which family do RNA-containing viruses causing acute respiratory viral infections (ARVI) belong to?",
+    "options": [
+      "Paramyxoviridae",
+      "Retroviridae",
+      "Togaviridae",
+      "Rhabdoviridae"
+    ],
+    "correct": "Paramyxoviridae"
+  },
+  {
+    "question": "Which family do RNA-containing viruses causing acute respiratory viral infections (ARVI) belong to?",
+    "options": [
+      "Picornaviridae",
+      "Bunyaviridae",
+      "Retroviridae",
+      "Rhabdoviridae"
+    ],
+    "correct": "Picornaviridae"
+  },
+  {
+    "question": "Which one is a rapid test used for the laboratory diagnosis of ARVI (acute respiratory viral infections)?",
+    "options": [
+      "rhinocytoscopy",
+      "dark-field microscopy",
+      "phase-contrast microscopy",
+      "microscopy of Gram-stained smears"
+    ],
+    "correct": "rhinocytoscopy"
+  },
+  {
+    "question": "The outer envelope of the influenza virus includes:",
+    "options": [
+      "hemagglutinin, neuraminidase",
+      "M-protein",
+      "RNA-polymerase",
+      "endonuclease"
+    ],
+    "correct": "hemagglutinin, neuraminidase"
+  },
+  {
+    "question": "The genome of the influenza virus is:",
+    "options": [
+      "fragmented RNA",
+      "double-stranded DNA molecule",
+      "non-fragmented RNA",
+      "single-stranded DNA",
+      "plus-strand RNA"
+    ],
+    "correct": "fragmented RNA"
+  },
+  {
+    "question": "What is the property of influenza viruses?",
+    "options": [
+      "RNA-containing",
+      "no surface antigens",
+      "the absence of the viral envelope (supercapsid)",
+      "cuboidal symmetry"
+    ],
+    "correct": "RNA-containing"
+  },
+  {
+    "question": "The property of Influenzavirus A is:",
+    "options": [
+      "it has no reverse transcriptase",
+      "it has no hemagglutinin",
+      "it has no viral envelope",
+      "it has no neuraminidase"
+    ],
+    "correct": "it has no reverse transcriptase"
+  },
+  {
+    "question": "The property of Influenzavirus С is:",
+    "options": [
+      "it has no neuraminidase",
+      "non-segmented RNA",
+      "it has no hemagglutinin",
+      "it has no viral envelope"
+    ],
+    "correct": "it has no neuraminidase"
+  },
+  {
+    "question": "Which antigens determine the subtype of the influenza virus?",
+    "options": [
+      "surface antigens",
+      "a fusion protein",
+      "hemolysin",
+      "a core antigen"
+    ],
+    "correct": "surface antigens"
+  },
+  {
+    "question": "The core antigen of the influenza virus is:",
+    "options": [
+      "type-specific",
+      "subtype-specific",
+      "contains liposaccharides",
+      "is detected in the precipitation test"
+    ],
+    "correct": "type-specific"
+  },
+  {
+    "question": "Which test samples are used for the virological testing (viral culture) of influenza?",
+    "options": [
+      "nasopharyngeal swabs",
+      "sputum",
+      "rectal swabs",
+      "ear swabs"
+    ],
+    "correct": "nasopharyngeal swabs"
+  },
+  {
+    "question": "Which assay is used for the indication of the influenza virus?",
+    "options": [
+      "hemagglutination assay",
+      "complement fixation test",
+      "passive hemagglutination assay",
+      "hemagglutination inhibition assay"
+    ],
+    "correct": "hemagglutination assay"
+  },
+  {
+    "question": "What is a specific feature of the influenza virus serodiagnosis?",
+    "options": [
+      "two blood serum samples taken on the 5-th and 15-th days of the disease are examined",
+      "serodiagnosis is a rapid test",
+      "both blood serum samples are stored at room temperature",
+      "paired blood serum samples taken on the 5-th and 30-th days of the diseases are examined"
+    ],
+    "correct": "two blood serum samples taken on the 5-th and 15-th days of the disease are examined"
+  },
+  {
+    "question": "The medications to treat influenza are:",
+    "options": [
+      "immunoglobulins",
+      "antibiotics",
+      "vaccines",
+      "bacteriophages"
+    ],
+    "correct": "immunoglobulins"
+  },
+  {
+    "question": "The preparation used for specific pre-exposure (scheduled) prophylaxis of influenza is:",
+    "options": [
+      "a subvirion vaccine",
+      "a divergent vaccine",
+      "interferon",
+      "a toxoid"
+    ],
+    "correct": "a subvirion vaccine"
+  },
+  {
+    "question": "The antigens of the influenza virus are all the ones mentioned below except:",
+    "options": [
+      "hyaluronidase",
+      "hemagglutinin",
+      "a core antigen",
+      "neuraminidase"
+    ],
+    "correct": "hyaluronidase"
+  },
+  {
+    "question": "Which assay is used for the identification of the influenza virus?",
+    "options": [
+      "hemagglutination inhibition assay",
+      "radioimmunoassay",
+      "precipitation test",
+      "agglutination assay"
+    ],
+    "correct": "hemagglutination inhibition assay"
+  },
+  {
+    "question": "Which one is the characteristic of rhinoviruses?",
+    "options": [
+      "spherical shape",
+      "bullet-like shape",
+      "a viral envelope",
+      "hemagglutinin"
+    ],
+    "correct": "spherical shape"
+  },
+  {
+    "question": "The taxonomic status of the mumps virus is:",
+    "options": [
+      "family Paramyxoviridae, genus Rubulavirus",
+      "family Paramyxoviridae, genus Coronavirus",
+      "family Orthomyxoviridae, genus Pneumovirus",
+      "family Reoviridae, genus Rhinovirus"
+    ],
+    "correct": "family Paramyxoviridae, genus Rubulavirus"
+  },
+  {
+    "question": "The mumps virus:",
+    "options": [
+      "has helical symmetry",
+      "does not have a viral envelope",
+      "contains hemagglutinin",
+      "is DNA-containing"
+    ],
+    "correct": "has helical symmetry"
+  },
+  {
+    "question": "Rapid diagnostic testing for mumps includes:",
+    "options": [
+      "detection of the virus in sputum by the immunofluorescence assay",
+      "detection of the virus in nasopharyngeal swabs samples cultured in cell cultures",
+      "detection of the virus in sputum by the hemagglutination inhibition assay",
+      "detection of the virus in a blood sample cultured in white mice"
+    ],
+    "correct": "detection of the virus in sputum by the immunofluorescence assay"
+  },
+  {
+    "question": "What is used for the specific prevention (prophylaxis) of mumps?",
+    "options": [
+      "live culture vaccine",
+      "molecular vaccine",
+      "toxoid",
+      "prophylaxis is not administered"
+    ],
+    "correct": "live culture vaccine"
+  },
+  {
+    "question": "The taxonomic status of the parainfluenza virus is:",
+    "options": [
+      "family Paramyxoviridae, genus Rubulavirus",
+      "family Paramyxoviridae, genus Coronavirus",
+      "family Orthomyxoviridae, genus Pneumovirus",
+      "family Reoviridae, genus Rhinovirus"
+    ],
+    "correct": "family Paramyxoviridae, genus Rubulavirus"
+  },
+  {
+    "question": "What is used for the specific prophylaxis (prevention) of parainfluenza?",
+    "options": [
+      "prophylaxis is not administered",
+      "toxoid",
+      "immunoglobulin",
+      "a split vaccine"
+    ],
+    "correct": "prophylaxis is not administered"
+  },
+  {
+    "question": "The viruses of the genus Mastadenovirus:",
+    "options": [
+      "are spherical",
+      "are bullet-shaped",
+      "have a viral envelope",
+      "have hemagglutinin"
+    ],
+    "correct": "are spherical"
+  },
+  {
+    "question": "The biological characteristic of adenoviruses is:",
+    "options": [
+      "they are simple",
+      "they contain RNA",
+      "they are complex",
+      "they have a viral matrix protein"
+    ],
+    "correct": "they are simple"
+  },
+  {
+    "question": "Which air-droplet transmitted infection is followed by a durable life-long immunity?",
+    "options": [
+      "rubella",
+      "influenza",
+      "parainfluenza",
+      "rhinovirus infection"
+    ],
+    "correct": "rubella"
+  },
+  {
+    "question": "The taxonomic status of the measles virus is:",
+    "options": [
+      "family Paramyxoviridae, genus Morbillivirus",
+      "family Paramyxoviridae, genus Coronavirus",
+      "family Orthomyxoviridae, genus Pneumovirus",
+      "family Reoviridae, genus Rhinovirus"
+    ],
+    "correct": "family Paramyxoviridae, genus Morbillivirus"
+  },
+  {
+    "question": "The biological properties of the measles virus are:",
+    "options": [
+      "complex, helical symmetry",
+      "simple, helical symmetry",
+      "simple, icosahedral symmetry",
+      "complex, icosahedral symmetry"
+    ],
+    "correct": "complex, helical symmetry"
+  },
+  {
+    "question": "Measles virus is cultured:",
+    "options": [
+      "in cultured cells with the formation of syncytia",
+      "in cultured cells without any cytopathic effect",
+      "in laboratory mice with characteristic clinical manifestations",
+      "in special growth media"
+    ],
+    "correct": "in cultured cells with the formation of syncytia"
+  },
+  {
+    "question": "Which rapid diagnostic test is used to detect measles virus?",
+    "options": [
+      "agglutination inhibition assay",
+      "precipitation test",
+      "agglutination assay",
+      "hemagglutination assay"
+    ],
+    "correct": "agglutination inhibition assay"
+  },
+  {
+    "question": "Which medical preparation is used for the pre-exposure scheduled prophylaxis (prevention) of measles?",
+    "options": [
+      "live vaccine",
+      "killed vaccine",
+      "toxoid",
+      "immunoglobulin",
+      "heterologous serum"
+    ],
+    "correct": "live vaccine"
+  },
+  {
+    "question": "The taxonomic status of the rubella virus is:",
+    "options": [
+      "family Togaviridae, genus Rubivirus",
+      "family Paramyxoviridae, genus Rubivirus",
+      "family Rhabdoviridae, genus Morbillivirus",
+      "family Picornaviridae, genus Paramyxovirus"
+    ],
+    "correct": "family Togaviridae, genus Rubivirus"
+  },
+  {
+    "question": "The virological diagnostic method (virus culture/isolation) of rubella involves:",
+    "options": [
+      "isolating the virus from a nasopharyngeal swab in cultured cells",
+      "isolating the virus from bile in a chicken embryo",
+      "indication in the immunofluorescence assay",
+      "indication in the agglutination assay"
+    ],
+    "correct": "isolating the virus from a nasopharyngeal swab in cultured cells"
+  },
+  {
+    "question": "What is used for the scheduled pre-exposure prophylaxis of rubella?",
+    "options": [
+      "attenuated vaccine",
+      "whole-cell vaccine",
+      "specific immunoglobulin",
+      "genetically engineered vaccine"
+    ],
+    "correct": "attenuated vaccine"
+  },
+  {
+    "question": "The structure of herpesviruses is:",
+    "options": [
+      "linear double-stranded DNA, a spherical virion with a viral envelope",
+      "double-stranded RNA, a spherical virion with a viral envelope",
+      "single-stranded DNA, a spherical virion without a viral envelope",
+      "single-stranded RNA, a spherical virion without a viral envelope"
+    ],
+    "correct": "linear double-stranded DNA, a spherical virion with a viral envelope"
+  },
+  {
+    "question": "What is a characteristic feature of Herpesviridae family viruses?",
+    "options": [
+      "they replicate in the nucleus",
+      "they replicate in the cytoplasm",
+      "they exit a cell by budding",
+      "they have a simple structure"
+    ],
+    "correct": "they replicate in the nucleus"
+  },
+  {
+    "question": "The viruses of Herpesviridae family are cultured:",
+    "options": [
+      "in cultured cells with the formation of distinctive giant cells",
+      "in cultured cells without any cytopathic effect",
+      "they do not reproduce in chicken embryos",
+      "in special growth media"
+    ],
+    "correct": "in cultured cells with the formation of distinctive giant cells"
+  },
+  {
+    "question": "Which rapid test is used to diagnose herpesvirus infections?",
+    "options": [
+      "polymerase chain reaction",
+      "hemagglutination inhibition assay",
+      "indirect hemagglutination assay",
+      "radioimmunoassay"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "Which method is used to diagnose a cytomegalovirus infection?",
+    "options": [
+      "saliva cytoscopy",
+      "the isolation of viruses in cell cultures",
+      "the detection of antibodies by the precipitation test",
+      "the detection of antigens by the polymerase chain reaction"
+    ],
+    "correct": "saliva cytoscopy"
+  },
+  {
+    "question": "Beta herpesviruses include:",
+    "options": [
+      "cytomegalovirus",
+      "Herpes simplex virus 1",
+      "Herpes simplex virus 2",
+      "Epstein-Barr virus",
+      "Varicella zoster virus"
+    ],
+    "correct": "cytomegalovirus"
+  },
+  {
+    "question": "Which rapid test is used to diagnose measles?",
+    "options": [
+      "ELISA",
+      "hemagglutination inhibition assay",
+      "сomplement fixation test",
+      "precipitation test"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "Which assay is used to diagnose a herpesvirus infection?",
+    "options": [
+      "immunofluorescence assay",
+      "precipitation test",
+      "agglutination assay",
+      "radial hemolysis assay"
+    ],
+    "correct": "immunofluorescence assay"
+  },
+  {
+    "question": "Gamma herpesviruses include:",
+    "options": [
+      "Epstein-Barr virus",
+      "Herpes simplex virus 2",
+      "cytomegalovirus",
+      "Varicella zoster virus",
+      "Herpes simplex virus 1"
+    ],
+    "correct": "Epstein-Barr virus"
+  },
+  {
+    "question": "Which preparation is used for the scheduled pre-exposure prophylaxis of measles?",
+    "options": [
+      "live attenuated vaccine",
+      "inactivated vaccine",
+      "toxoid",
+      "heterologous serum"
+    ],
+    "correct": "live attenuated vaccine"
+  },
+  {
+    "question": "The mumps virus is:",
+    "options": [
+      "complex, RNA-containing",
+      "simple, RNA-containing",
+      "simple, DNA-containing",
+      "complex, DNA-containing"
+    ],
+    "correct": "complex, RNA-containing"
+  },
+  {
+    "question": "All these biological materials are used to diagnose influenza except:",
+    "options": [
+      "urine",
+      "blood serum",
+      "sputum",
+      "nasopharyngeal swabs"
+    ],
+    "correct": "urine"
+  },
+  {
+    "question": "All these are antigens of the measles virus except:",
+    "options": [
+      "neuraminidase",
+      "hemagglutinin",
+      "nucleocapsid protein",
+      "matrix protein"
+    ],
+    "correct": "neuraminidase"
+  },
+  {
+    "question": "The viruses of Paramyxoviridae family affect:",
+    "options": [
+      "the respiratory system",
+      "the gastrointestinal tract",
+      "the cardiovascular system",
+      "the urogenital system",
+      "the nervous system"
+    ],
+    "correct": "the respiratory system"
+  },
+  {
+    "question": "All these are the diseases caused by the viruses of Paramyxoviridae family except:",
+    "options": [
+      "West Nile fever",
+      "parainfluenza",
+      "human respiratory syncytial virus infection",
+      "measles",
+      "mumps"
+    ],
+    "correct": "West Nile fever"
+  },
+  {
+    "question": "All these virus families can cause gastroenteritis except:",
+    "options": [
+      "Paramyxoviridae",
+      "Noroviruses",
+      "Rotaviruses",
+      "Astraviridae",
+      "Coronaviridae"
+    ],
+    "correct": "Paramyxoviridae"
+  },
+  {
+    "question": "What are the properties of Сoronaviridae family viruses?",
+    "options": [
+      "complex with icosahedral symmetry",
+      "simple with helical symmetry",
+      "they have hemagglutinating properties",
+      "resistant to ether"
+    ],
+    "correct": "complex with icosahedral symmetry"
+  },
+  {
+    "question": "What are the properties of Astroviridae family viruses?",
+    "options": [
+      "simple with icosahedral symmetry",
+      "complex with helical symmetry",
+      "they have hemagglutinating properties",
+      "resistant to ether"
+    ],
+    "correct": "simple with icosahedral symmetry"
+  },
+  {
+    "question": "The antigenic variation of influenza A virus is provided by:",
+    "options": [
+      "fragmented viral RNA",
+      "helical symmetry",
+      "high reproduction rate",
+      "the presence of a viral envelope"
+    ],
+    "correct": "fragmented viral RNA"
+  },
+  {
+    "question": "The genetic mechanisms of influenza A virus antigenic variation are:",
+    "options": [
+      "antigenic shift and antigenic drift",
+      "alternative splicing",
+      "conjugation",
+      "transformation",
+      "transduction"
+    ],
+    "correct": "antigenic shift and antigenic drift"
+  },
+  {
+    "question": "All these methods are used for the laboratory diagnosis of influenza except:",
+    "options": [
+      "allergy tests",
+      "viral culture tests",
+      "serologic tests",
+      "rapid tests"
+    ],
+    "correct": "allergy tests"
+  },
+  {
+    "question": "All these preparation are used for the prophylaxis of influenza except:",
+    "options": [
+      "antibiotics",
+      "vaccines",
+      "rimantadine",
+      "immunoglobulin",
+      "interferon"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "All these are the properties of adenoviruses except:",
+    "options": [
+      "RNA-containing",
+      "DNA-containing",
+      "icosahedral symmetry",
+      "they have no viral envelope"
+    ],
+    "correct": "RNA-containing"
+  },
+  {
+    "question": "All these are the indication methods of the measles virus in infected cell cultures except:",
+    "options": [
+      "destruction type cytopathic effect",
+      "cytopathic effect with the formation of syncytia",
+      "formation of intracellular inclusion bodies",
+      "hemadsorption test",
+      "hemagglutination test"
+    ],
+    "correct": "destruction type cytopathic effect"
+  },
+  {
+    "question": "The characteristic feature of the rubella virus is:",
+    "options": [
+      "teratogenicity",
+      "antigenic heterogeneity",
+      "high variability",
+      "inability to reproduce independently"
+    ],
+    "correct": "teratogenicity"
+  },
+  {
+    "question": "A multivalent influenza serum is used for:",
+    "options": [
+      "rapid testing",
+      "scheduled (pre-exposure) prophylaxis",
+      "serodiagnosis",
+      "treatment"
+    ],
+    "correct": "rapid testing"
+  },
+  {
+    "question": "The influenza virus reproduces:",
+    "options": [
+      "in the epithelial cells of the respiratory tract",
+      "in the cells of the lymph nodes in the respiratory tract",
+      "in the macrophages of the lymph nodes",
+      "in RBCs (erythrocytes)"
+    ],
+    "correct": "in the epithelial cells of the respiratory tract"
+  },
+  {
+    "question": "The cytopathic effect produced by alpha herpesviruses is:",
+    "options": [
+      "intranuclear inclusions",
+      "cytoplasmic inclusions",
+      "cell destruction",
+      "formation of a symplast"
+    ],
+    "correct": "intranuclear inclusions"
+  },
+  {
+    "question": "What is a property of influenza viruses?",
+    "options": [
+      "helical symmetry",
+      "they have one serotype",
+      "they have no viral envelope",
+      "DNA-containing"
+    ],
+    "correct": "helical symmetry"
+  },
+  {
+    "question": "Measles viruses are cultured:",
+    "options": [
+      "in cultured cells with the formation of syncytia",
+      "in cultured cells without any cytopathic effect",
+      "in hepatocytes",
+      "in chicken embryos"
+    ],
+    "correct": "in cultured cells with the formation of syncytia"
+  },
+  {
+    "question": "The family Picornaviridae includes:",
+    "options": [
+      "ЕСНО viruses",
+      "hepatitis С viruses",
+      "reoviruses",
+      "hepatitis Е viruses"
+    ],
+    "correct": "ЕСНО viruses"
+  },
+  {
+    "question": "The family Picornaviridae includes:",
+    "options": [
+      "Coxsackieviruses",
+      "rubella viruses",
+      "Epstein-Barr viruses",
+      "rotaviruses"
+    ],
+    "correct": "Coxsackieviruses"
+  },
+  {
+    "question": "The structure of enteroviruses is:",
+    "options": [
+      "RNA, a spherical virion without a viral envelope",
+      "RNA, a spherical virion with a viral envelope",
+      "linear DNA, a spherical virion with a viral envelope",
+      "single-stranded DNA, a spherical virion without a viral envelope"
+    ],
+    "correct": "RNA, a spherical virion without a viral envelope"
+  },
+  {
+    "question": "The reproduction of enteroviruses can occur:",
+    "options": [
+      "in cell cultures with non-specific cell degeneration",
+      "in cell cultures with the formation of syncytia",
+      "in the body of guinea-pigs with distinctive clinical manifestations",
+      "in chicken embryos"
+    ],
+    "correct": "in cell cultures with non-specific cell degeneration"
+  },
+  {
+    "question": "The viral culture (virological) testing for enterovirus infections includes:",
+    "options": [
+      "infecting cell cultures",
+      "infecting chicken embryos",
+      "indication of the virus by the hemagglutination assay",
+      "identification of the virus by its cytopathic effect"
+    ],
+    "correct": "infecting cell cultures"
+  },
+  {
+    "question": "Serodiagnostic testing of enterovirus infections involves:",
+    "options": [
+      "testing the blood serum samples taken from a patient twice",
+      "isolation and indication of viruses",
+      "detection of antigens in a patient’s urine",
+      "identification of isolated viruses"
+    ],
+    "correct": "testing the blood serum samples taken from a patient twice"
+  },
+  {
+    "question": "The basic sample material used for the laboratory diagnosis of fecal-orally transmitted viral hepatitis is:",
+    "options": [
+      "feces",
+      "liver biopsy samples",
+      "urine",
+      "sputum"
+    ],
+    "correct": "feces"
+  },
+  {
+    "question": "The basic sample material used for the laboratory diagnosis of fecal-orally transmitted viral hepatitis is:",
+    "options": [
+      "blood serum",
+      "liver biopsy samples",
+      "sputum",
+      "urine"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "Which assay is used to detect the antigens of viral hepatitis pathogens in feces?",
+    "options": [
+      "ELISA",
+      "agglutination assay",
+      "indirect hemagglutination assay",
+      "flocculation test"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "Which assay is used to detect viral hepatitis infectious agents in feces?",
+    "options": [
+      "polymerase chain reaction",
+      "agglutination assay",
+      "precipitation test",
+      "flocculation test"
+    ],
+    "correct": "polymerase chain reaction"
+  },
+  {
+    "question": "Which assay is used to detect the antigens of viral hepatitis pathogens in feces?",
+    "options": [
+      "immune electron microscopy",
+      "hemagglutination assay",
+      "indirect hemagglutination assay",
+      "flocculation test"
+    ],
+    "correct": "immune electron microscopy"
+  },
+  {
+    "question": "Hepatitis A viruses belong to the family:",
+    "options": [
+      "Picornaviridae",
+      "Hepadnoviridae",
+      "Flaviviridar",
+      "Deltaviridae",
+      "Caliciviridae"
+    ],
+    "correct": "Picornaviridae"
+  },
+  {
+    "question": "What is a property of hepatitis A virus?",
+    "options": [
+      "plus-strand single-stranded RNA",
+      "double-stranded RNA",
+      "bullet-like shape",
+      "a viral envelope"
+    ],
+    "correct": "plus-strand single-stranded RNA"
+  },
+  {
+    "question": "What is a property of hepatitis A virus?",
+    "options": [
+      "it exits a cell by bursting",
+      "it has three serotypes",
+      "it is cultured in chicken embryos",
+      "it produces a distinctive cytopathic effect with the formation of syncytia"
+    ],
+    "correct": "it exits a cell by bursting"
+  },
+  {
+    "question": "Hepatitis A virus can be detected:",
+    "options": [
+      "in feces",
+      "in sperm",
+      "in vaginal discharge",
+      "in urine"
+    ],
+    "correct": "in feces"
+  },
+  {
+    "question": "The preparation used for the prevention of viral hepatitis A is:",
+    "options": [
+      "a killed (inactivated) vaccine",
+      "bacteriophages",
+      "a live vaccine",
+      "eubiotics"
+    ],
+    "correct": "a killed (inactivated) vaccine"
+  },
+  {
+    "question": "The preparation used for the prevention of viral hepatitis A is:",
+    "options": [
+      "immunoglobulin",
+      "a bacteriophage",
+      "a live vaccine",
+      "a divergent vaccine"
+    ],
+    "correct": "immunoglobulin"
+  },
+  {
+    "question": "The taxonomic status of hepatitis E virus is:",
+    "options": [
+      "Caliciviridae family, Hepevirus genus",
+      "Paramyxoviridae family, Coronavirus genus",
+      "Orthomyxoviridae family, Pneumovirus genus",
+      "Paramyxoviridae family, Paramyxovirus genus"
+    ],
+    "correct": "Caliciviridae family, Hepevirus genus"
+  },
+  {
+    "question": "What is a property of hepatitis E virus?",
+    "options": [
+      "RNA-containing",
+      "a viral envelope",
+      "bullet-like shape",
+      "it is cultured in chicken embryos"
+    ],
+    "correct": "RNA-containing"
+  },
+  {
+    "question": "The diagnosing procedure of viral hepatitis E includes:",
+    "options": [
+      "detection of the virus in blood serum by PCR",
+      "detection of the virus in blood serum by the hemagglutination inhibition assay",
+      "detection of antibodies by the neutralization test",
+      "detection of antibodies by the precipitation test"
+    ],
+    "correct": "detection of the virus in blood serum by PCR"
+  },
+  {
+    "question": "Rotaviruses belong to the family:",
+    "options": [
+      "Reoviridae",
+      "Picornaviridae",
+      "Rhabdoviridae",
+      "Caliciviridae"
+    ],
+    "correct": "Reoviridae"
+  },
+  {
+    "question": "The morphology of rotaviruses is:",
+    "options": [
+      "simple, RNA-containing",
+      "complex, DNA-containing",
+      "simple, DNA-containing",
+      "complex, RNA-containing"
+    ],
+    "correct": "simple, RNA-containing"
+  },
+  {
+    "question": "Which one is a property of Rotaviruses?",
+    "options": [
+      "a viral envelope",
+      "contain transcriptase",
+      "are cultured in mice",
+      "are not resistant in the environment"
+    ],
+    "correct": "a viral envelope"
+  },
+  {
+    "question": "The diagnosing procedure of a rotavirus infection includes:",
+    "options": [
+      "detection of a virus in feces by immune electron microscopy",
+      "detection of a virus in blood serum by the hemagglutination inhibition assay",
+      "detection of antibodies by the precipitation test",
+      "detection of antibodies by the agglutination assay"
+    ],
+    "correct": "detection of a virus in feces by immune electron microscopy"
+  },
+  {
+    "question": "What is a property of Hepatitis E virus?",
+    "options": [
+      "no viral envelope",
+      "DNA-containing",
+      "bullet-like shape",
+      "it is cultured in chicken embryos"
+    ],
+    "correct": "no viral envelope"
+  },
+  {
+    "question": "Which rapid test is used to diagnose acute viral intestinal infections?",
+    "options": [
+      "immune electron microscopy",
+      "electron microscopy",
+      "agglutination assay",
+      "flocculation test"
+    ],
+    "correct": "immune electron microscopy"
+  },
+  {
+    "question": "The family Picornaviridae includes all these viruses except:",
+    "options": [
+      "Hepatitis Е viruses",
+      "rhinoviruses",
+      "Coxsackie viruses",
+      "poliomyelitis viruses"
+    ],
+    "correct": "Hepatitis Е viruses"
+  },
+  {
+    "question": "The viruses of this family can cause intestinal infections:",
+    "options": [
+      "Coronaviridae",
+      "Hepadnoviridae",
+      "Herpesviridae",
+      "Paramyxoviridae"
+    ],
+    "correct": "Coronaviridae"
+  },
+  {
+    "question": "The viruses of this family can cause intestinal infections:",
+    "options": [
+      "Adenoviridae",
+      "Hepadnoviridae",
+      "Herpesviridae",
+      "Paramyxoviridae"
+    ],
+    "correct": "Adenoviridae"
+  },
+  {
+    "question": "The viruses of this family can cause intestinal infections:",
+    "options": [
+      "Picornaviridae",
+      "Hepadnoviridae",
+      "Herpesviridae",
+      "Paramyxoviridae"
+    ],
+    "correct": "Picornaviridae"
+  },
+  {
+    "question": "The taxonomic status of Coxsackie viruse is:",
+    "options": [
+      "Picornaviridae family, Enterovirus genus",
+      "Picornaviridae family, Rhinovirus genus",
+      "Picornaviridae family, Hepatovirus genus",
+      "Flaviviridae family, Flavivirus genus",
+      "Picornaviridae family, Aphtovirus genus"
+    ],
+    "correct": "Picornaviridae family, Enterovirus genus"
+  },
+  {
+    "question": "All these samples can be used for the laboratory diagnosis of poliomyelitis except:",
+    "options": [
+      "eye conjunctiva discharge",
+      "cerebrospinal fluid",
+      "feces",
+      "nasopharyngeal discharge",
+      "blood serum"
+    ],
+    "correct": "eye conjunctiva discharge"
+  },
+  {
+    "question": "Which methods are used during the laboratory diagnosing procedure of poliomyelitis?",
+    "options": [
+      "viral culture (virological), serologic",
+      "viroscopy, viral culture (virological)",
+      "viral culture (virological), allergy testing",
+      "serologic, allergy testing"
+    ],
+    "correct": "viral culture (virological), serologic"
+  },
+  {
+    "question": "Viral hepatitises with the fecal-oral transmission route are:",
+    "options": [
+      "hepatitis A, hepatitis Е",
+      "hepatitis В, hepatitis С",
+      "hepatitis С, hepatitis G",
+      "hepatitis В, hepatitis D",
+      "hepatitis Е, hepatitis В"
+    ],
+    "correct": "hepatitis A, hepatitis Е"
+  },
+  {
+    "question": "The viruses of these families can cause viral gastroenteritis:",
+    "options": [
+      "Coronaviridae",
+      "Paramyxoviridae",
+      "Arboviridae",
+      "Rhinoviridae"
+    ],
+    "correct": "Coronaviridae"
+  },
+  {
+    "question": "Enterovirus genus includes:",
+    "options": [
+      "rhinoviruses",
+      "rotaviruses",
+      "hepatitis В virus",
+      "measles virus"
+    ],
+    "correct": "rhinoviruses"
+  },
+  {
+    "question": "All these are picornaviruses passed with feces except:",
+    "options": [
+      "rhinoviruses",
+      "Coxsackie viruses",
+      "polioviruses",
+      "ЕСНО viruses",
+      "Hepatitis A virus"
+    ],
+    "correct": "rhinoviruses"
+  },
+  {
+    "question": "At present there is specific prophylaxis only against enterovirus infections caused by:",
+    "options": [
+      "hepatitis viruses",
+      "Coxsackie viruses",
+      "rhinoviruses",
+      "ECHO viruses"
+    ],
+    "correct": "hepatitis viruses"
+  },
+  {
+    "question": "Hepatitis viruses with the parenteral transmission route are cultured in:",
+    "options": [
+      "apes",
+      "newborn mice",
+      "chicken embryos",
+      "Hanks medium (HBSS)"
+    ],
+    "correct": "apes"
+  },
+  {
+    "question": "All these are the factors of transmission of parenteral viral hepatitises except:",
+    "options": [
+      "air",
+      "medical equipment contaminated with patients’ blood",
+      "tattoo supplies",
+      "dental instruments"
+    ],
+    "correct": "air"
+  },
+  {
+    "question": "Which sample material is used for the diagnosing procedure of blood-borne viral hepatitis?",
+    "options": [
+      "blood serum",
+      "saliva",
+      "feces",
+      "urine"
+    ],
+    "correct": "blood serum"
+  },
+  {
+    "question": "The taxonomic status of Hepatitis B is:",
+    "options": [
+      "Hepadnaviridae family, Orthohaepadnanavirus genus",
+      "Hepadnaviridae family, Coronavirus genus",
+      "Orthomyxoviridae family, Pneumovirus genus",
+      "Paramyxoviridae family, Paramyxovirus genus",
+      "Reoviridae family, Rhinovirus genus"
+    ],
+    "correct": "Hepadnaviridae family, Orthohaepadnanavirus genus"
+  },
+  {
+    "question": "The structure of Hepatitis B virus is:",
+    "options": [
+      "circular DNA",
+      "fragmented RNA",
+      "no viral envelope",
+      "helical symmetry"
+    ],
+    "correct": "circular DNA"
+  },
+  {
+    "question": "The property of Hepatitis B virus is:",
+    "options": [
+      "spherical shape",
+      "bullet-like shape",
+      "resistance to ether",
+      "it is cultured in white mice"
+    ],
+    "correct": "spherical shape"
+  },
+  {
+    "question": "The characteristic feature of НBeAg is:",
+    "options": [
+      "it is located in the core of a virion",
+      "it is located on the surface of a virion",
+      "it is a polypeptide similar to HBsAg",
+      "it is a lipopolysaccharide"
+    ],
+    "correct": "it is located in the core of a virion"
+  },
+  {
+    "question": "The antigen of Hepatitis B virus located in the viral envelope is:",
+    "options": [
+      "НВs antigen",
+      "НВс antigen",
+      "НВe antigen",
+      "НВх antigen"
+    ],
+    "correct": "НВs antigen"
+  },
+  {
+    "question": "The characteristic feature of HBc antigen is:",
+    "options": [
+      "it is not detected in a free state in the body fluids",
+      "it is a lipopolysaccharide",
+      "it is located in a viral envelope of a virion",
+      "it indicates the reproduction of a virus"
+    ],
+    "correct": "it is not detected in a free state in the body fluids"
+  },
+  {
+    "question": "The characteristic feature of НВs antigen is:",
+    "options": [
+      "it causes antigenemia (it is the antigen which is present in blood)",
+      "it is located in the core of a virion",
+      "it cannot be found in a free state",
+      "it indicates that a patient is not contagious"
+    ],
+    "correct": "it causes antigenemia (it is the antigen which is present in blood)"
+  },
+  {
+    "question": "The reproduction of Hepatitis B virus occurs in:",
+    "options": [
+      "hepatocytes",
+      "the epithelium of the intestine",
+      "RBCs (erythrocytes)",
+      "lymphocytes"
+    ],
+    "correct": "hepatocytes"
+  },
+  {
+    "question": "The sample material used for the diagnosis of hepatitis B is:",
+    "options": [
+      "blood",
+      "feces",
+      "urine",
+      "cerebrospinal fluid"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "Which method is used to diagnose hepatitis B?",
+    "options": [
+      "detection of the antibodies against the antigens of the virus in blood serum",
+      "isolation of the pathogen in cultured cells",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of the antibodies against the antigens of the virus in blood serum"
+  },
+  {
+    "question": "Which method is used to diagnose hepatitis B?",
+    "options": [
+      "detection of the viral antigens in the sample material",
+      "isolation of the pathogen in cultured cells",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of the viral antigens in the sample material"
+  },
+  {
+    "question": "Which assay is used to detect НВs antigen?",
+    "options": [
+      "ELISA",
+      "hemagglutination inhibition assay",
+      "agglutination assay",
+      "neutralization test"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "The vaccine against hepatitis B is:",
+    "options": [
+      "a genetically engineered yeast-based vaccine",
+      "a live cell-culture based vaccine",
+      "an inactivated cell-culture based vaccine",
+      "a split virus vaccine",
+      "a subunit vaccine"
+    ],
+    "correct": "a genetically engineered yeast-based vaccine"
+  },
+  {
+    "question": "The property of Hepatitis C virus is:",
+    "options": [
+      "it belongs to the family Flaviviridae",
+      "it has a simple structure",
+      "it is DNA-containing",
+      "it is not sensitive to ether"
+    ],
+    "correct": "it belongs to the family Flaviviridae"
+  },
+  {
+    "question": "The property of Hepatitis C virus is:",
+    "options": [
+      "it is RNA-containing",
+      "it belongs to the family Adenoviridae",
+      "it has a simple structure",
+      "it is not sensitive to ether"
+    ],
+    "correct": "it is RNA-containing"
+  },
+  {
+    "question": "Which method is used during the diagnosing procedure of hepatitis C?",
+    "options": [
+      "detection of the circulating antibodies against the viral antigens in blood serum",
+      "isolation of the pathogen in cultured cells",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of the circulating antibodies against the viral antigens in blood serum"
+  },
+  {
+    "question": "Which method is used during the diagnosing procedure of hepatitis C?",
+    "options": [
+      "detection of the viral antigens in the sample material",
+      "isolation of the pathogen in cultured cells",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of the viral antigens in the sample material"
+  },
+  {
+    "question": "What is the basic assay used to diagnose viral hepatitis C?",
+    "options": [
+      "ELISA",
+      "hemagglutination inhibition assay",
+      "hemagglutination assay",
+      "neutralization test"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "The property of Hepatitis D virus is:",
+    "options": [
+      "RNA-containing",
+      "DNA-containing",
+      "it is cultured in cultured cells",
+      "it is transmitted from animals to humans"
+    ],
+    "correct": "RNA-containing"
+  },
+  {
+    "question": "The property of Hepatitis D virus is:",
+    "options": [
+      "it is defective",
+      "it is DNA-containing",
+      "it is cultured in cultured cells",
+      "it is transmitted from animals to humans"
+    ],
+    "correct": "it is defective"
+  },
+  {
+    "question": "The distinctive feature of НBeAg is:",
+    "options": [
+      "it indicates the reproduction of the virus",
+      "it is located on the surface of the virion",
+      "it is a polypeptide similar to HBsAg",
+      "it indicates the convalescence stage"
+    ],
+    "correct": "it indicates the reproduction of the virus"
+  },
+  {
+    "question": "Which virus is DNA-containing?:",
+    "options": [
+      "Hepatitis B virus",
+      "Hepatitis A virus",
+      "Hepatitis C virus",
+      "Hepatitis D virus",
+      "Hepatitis E virus"
+    ],
+    "correct": "Hepatitis B virus"
+  },
+  {
+    "question": "The characteristic feature of Hepatitis B virus is:",
+    "options": [
+      "thermoresistance",
+      "the need for the helper virus",
+      "deficient DNA",
+      "extrahepatic replication"
+    ],
+    "correct": "thermoresistance"
+  },
+  {
+    "question": "The serological marker of Hepatitis B virus active replication is:",
+    "options": [
+      "НВе-Ag",
+      "НВs-Ag",
+      "НВс-Ag"
+    ],
+    "correct": "НВе-Ag"
+  },
+  {
+    "question": "The human body responds to hepatitis B vaccine by producing:",
+    "options": [
+      "anti-HBs antibodies",
+      "anti-HAV IgG",
+      "anti-HBcore (total antibodies)"
+    ],
+    "correct": "anti-HBs antibodies"
+  },
+  {
+    "question": "Vaccines against hepatitis B also give protection against:",
+    "options": [
+      "hepatitis D",
+      "hepatitis E",
+      "hepatitis C",
+      "hepatitis A"
+    ],
+    "correct": "hepatitis D"
+  },
+  {
+    "question": "Specific prophylaxis against hepatitis C involves:",
+    "options": [
+      "it does not exist",
+      "administering a live vaccine",
+      "administering a recombinant vaccine",
+      "administering eubiotics"
+    ],
+    "correct": "it does not exist"
+  },
+  {
+    "question": "All these are the properties of Hepatitis D virus except:",
+    "options": [
+      "reproduction in the presence of НСV",
+      "it is a defective virus",
+      "it cannot cause a monoinfection",
+      "reproduction in the presence of НВV",
+      "НВs-Ag is present in the viral envelope of НDV"
+    ],
+    "correct": "reproduction in the presence of НСV"
+  },
+  {
+    "question": "The serological markers of Hepatitis D virus are all the ones mentioned below except:",
+    "options": [
+      "НВs-Ag",
+      "anti-НDV IgM",
+      "anti-НDV IgG",
+      "viral RNA",
+      "anti-НDV total antibodies"
+    ],
+    "correct": "НВs-Ag"
+  },
+  {
+    "question": "Hepatitis D develops:",
+    "options": [
+      "if a person who has acute hepatitis B is infected with HDV (as a superinfection)",
+      "as a monoinfection caused by НDV",
+      "simultaneously with a НGV-caused infection (as a coinfection)",
+      "simultaneously with a НСV-caused infection (as a coinfection)"
+    ],
+    "correct": "if a person who has acute hepatitis B is infected with HDV (as a superinfection)"
+  },
+  {
+    "question": "Specific prophylaxis against hepatitis D is:",
+    "options": [
+      "vaccination against hepatitis B",
+      "observing personal and social hygiene",
+      "vaccination against hepatitis A",
+      "interferon"
+    ],
+    "correct": "vaccination against hepatitis B"
+  },
+  {
+    "question": "Hepatitis G virus:",
+    "options": [
+      "is RNA-containing",
+      "contains reverse transcriptase",
+      "has a simple structure",
+      "is bullet-shaped"
+    ],
+    "correct": "is RNA-containing"
+  },
+  {
+    "question": "Hepatitis C is transmitted through all these routes except:",
+    "options": [
+      "eating contaminated food products",
+      "intravenous infusions",
+      "extracorporeal dialysis",
+      "blood transfusion"
+    ],
+    "correct": "eating contaminated food products"
+  },
+  {
+    "question": "The source of a Hepatitis B virus-caused infection is:",
+    "options": [
+      "an asymptomatic virus carrier",
+      "sick animals",
+      "food products",
+      "the water in swimming pools"
+    ],
+    "correct": "an asymptomatic virus carrier"
+  },
+  {
+    "question": "Hepatitis B virus is cultured in:",
+    "options": [
+      "apes",
+      "newborn mice",
+      "chicken embryos",
+      "cultured cells"
+    ],
+    "correct": "apes"
+  },
+  {
+    "question": "The properties of Hepatitis B virus are:",
+    "options": [
+      "DNA-containing, complex",
+      "DNA-containing, simple",
+      "RNA-containing, complex",
+      "RNA-containing, simple"
+    ],
+    "correct": "DNA-containing, complex"
+  },
+  {
+    "question": "Hepatitis B virus is transmitted by all these routes except:",
+    "options": [
+      "airborne-droplet",
+      "sexual",
+      "transplacental",
+      "during medical and cosmetic procedures",
+      "through blood transfusion"
+    ],
+    "correct": "airborne-droplet"
+  },
+  {
+    "question": "Hemorrhagic fever with renal syndrome is caused by:",
+    "options": [
+      "viruses",
+      "fungi",
+      "bacteria",
+      "prions"
+    ],
+    "correct": "viruses"
+  },
+  {
+    "question": "The taxonomic status of the infectious agent causing hemorrhagic fever with renal syndrome is:",
+    "options": [
+      "Bunyaviridae family; Hantavirus genus",
+      "Togaviridae family; Hepacivirus genus",
+      "Flaviviridae family; Flavivirus genus",
+      "Flaviviridae family; Hepadnavirus genus",
+      "Paramyxoviridae family; Flavivirus genus"
+    ],
+    "correct": "Bunyaviridae family; Hantavirus genus"
+  },
+  {
+    "question": "The morphology of hantaviruses is:",
+    "options": [
+      "complex, RNA-containing",
+      "complex, DNA-containing",
+      "simple, DNA-containing",
+      "simple, RNA-containing"
+    ],
+    "correct": "complex, RNA-containing"
+  },
+  {
+    "question": "The rapid testing of hemorrhagic fever with renal syndrome involves:",
+    "options": [
+      "detection of the virus in urine by the immunofluorescence assay",
+      "detection of the virus from nasopharyngeal swabs in cultured cells",
+      "detection of the virus in sputum by the hemagglutination inhibition assay",
+      "detection of the virus in blood in infected white mice"
+    ],
+    "correct": "detection of the virus in urine by the immunofluorescence assay"
+  },
+  {
+    "question": "Which assay is used for the rapid testing of hemorrhagic fever with renal syndrome?",
+    "options": [
+      "ELISA",
+      "hemagglutination inhibition assay",
+      "hemagglutination assay",
+      "precipitation test"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "Which assay is used during the serological testing for hemorrhagic fever with renal syndrome?",
+    "options": [
+      "indirect hemagglutination assay",
+      "hemagglutination inhibition assay",
+      "hemagglutination assay",
+      "agglutination assay"
+    ],
+    "correct": "indirect hemagglutination assay"
+  },
+  {
+    "question": "The taxonomiс status of Poliovirus is:",
+    "options": [
+      "Picornaviridae family, Enterovirus genus",
+      "Picornaviridae family, Rhinovirus genus",
+      "Rhabdoviridae family, Enterovirus genus"
+    ],
+    "correct": "Picornaviridae family, Enterovirus genus"
+  },
+  {
+    "question": "The structure of the poliovirus genome is:",
+    "options": [
+      "plus-strand single-stranded RNA",
+      "fragmented DNA",
+      "double-stranded DNA",
+      "double-stranded RNA",
+      "minus-strand fragmented RNA"
+    ],
+    "correct": "plus-strand single-stranded RNA"
+  },
+  {
+    "question": "The characteristic feature of poliovirus is:",
+    "options": [
+      "icosahedral symmetry",
+      "helical symmetry",
+      "its replication occurs in the nucleus",
+      "it exits the cell by budding"
+    ],
+    "correct": "icosahedral symmetry"
+  },
+  {
+    "question": "The characteristic feature of poliovirus is:",
+    "options": [
+      "its replication occurs in the cytoplasm",
+      "helical symmetry",
+      "its replication occurs in the nucleus",
+      "it exits the cell by budding"
+    ],
+    "correct": "its replication occurs in the cytoplasm"
+  },
+  {
+    "question": "The characteristic feature of poliovirus is:",
+    "options": [
+      "it exits the cell by bursting it (cell lysis)",
+      "helical symmetry",
+      "its replication occurs in the nucleus",
+      "it exits the cell by budding"
+    ],
+    "correct": "it exits the cell by bursting it (cell lysis)"
+  },
+  {
+    "question": "The property of poliovirus is:",
+    "options": [
+      "it attacks motor neurons",
+      "it enters the bloodstream",
+      "it enters urine",
+      "it affects the liver"
+    ],
+    "correct": "it attacks motor neurons"
+  },
+  {
+    "question": "The sample material for the serological testing of poliomyelitis is:",
+    "options": [
+      "blood",
+      "feces",
+      "urine",
+      "cerebrospinal fluid"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "Polioviruses are cultured in:",
+    "options": [
+      "cell cultures",
+      "chicken embryos",
+      "laboratory rabbits",
+      "the intestine of the body lice"
+    ],
+    "correct": "cell cultures"
+  },
+  {
+    "question": "The indication technique of polioviruses in a cell culture is:",
+    "options": [
+      "formation of viral plaques",
+      "hemadsorption assay",
+      "neutralization test",
+      "hemagglutination assay"
+    ],
+    "correct": "formation of viral plaques"
+  },
+  {
+    "question": "The indication technique of polioviruses in a cell culture is:",
+    "options": [
+      "cytopathic effect",
+      "neutralization test",
+      "PCR",
+      "complement fixation test",
+      "hemagglutination assay"
+    ],
+    "correct": "cytopathic effect"
+  },
+  {
+    "question": "Which assay is used to differentiate between the serotypes of poliovirus?",
+    "options": [
+      "neutralization test",
+      "hemagglutination inhibition assay",
+      "precipitation test",
+      "complement fixation test"
+    ],
+    "correct": "neutralization test"
+  },
+  {
+    "question": "The vaccine used for the specific prophylaxis of poliomyelitis is:",
+    "options": [
+      "inactivated cell-culture based",
+      "chemical",
+      "live embryo cell",
+      "live genetically engineered"
+    ],
+    "correct": "inactivated cell-culture based"
+  },
+  {
+    "question": "The vaccine used for the specific prophylaxis of poliomyelitis is:",
+    "options": [
+      "live cell-culture based",
+      "chemical",
+      "inactivated embryo cell",
+      "live embryo cell"
+    ],
+    "correct": "live cell-culture based"
+  },
+  {
+    "question": "All these are characteristic features of polioviruses except:",
+    "options": [
+      "high antigenic variability",
+      "icosahedral symmetry",
+      "replication in the cytoplasm",
+      "cytolysis of target cells"
+    ],
+    "correct": "high antigenic variability"
+  },
+  {
+    "question": "According to their antigenic properties polioviruses are subdivided into:",
+    "options": [
+      "3 serotypes",
+      "4 serotypes",
+      "7 serotypes",
+      "6 serotypes"
+    ],
+    "correct": "3 serotypes"
+  },
+  {
+    "question": "Sabin’s oral polio vaccine contains:",
+    "options": [
+      "attenuated strains of poliviruses",
+      "poliviruses inactivated by heating",
+      "polioviruses inactivated with formalin",
+      "antigens against polioviruses"
+    ],
+    "correct": "attenuated strains of poliviruses"
+  },
+  {
+    "question": "Sabin’s oral polio vaccine is used for:",
+    "options": [
+      "scheduled (pre-exposure) specific prophylaxis",
+      "urgent (post-exposure) specific prophylaxis",
+      "early pre-exposure non-specific prophylaxis",
+      "treatment"
+    ],
+    "correct": "scheduled (pre-exposure) specific prophylaxis"
+  },
+  {
+    "question": "All these are characteristic features of HIV except:",
+    "options": [
+      "the need for a helper virus",
+      "affinity to CD+ T helper cells",
+      "the presence of reverse transcriptase",
+      "a conical or cylindrical core / nucleocapsid",
+      "high antigenic variability"
+    ],
+    "correct": "the need for a helper virus"
+  },
+  {
+    "question": "All these are the transmission routes of HIV infection except:",
+    "options": [
+      "sharing tableware (dishes)",
+      "sexual",
+      "during the tattooing process",
+      "intravenous drug administration"
+    ],
+    "correct": "sharing tableware (dishes)"
+  },
+  {
+    "question": "The basic assay within the laboratory diagnosing procedure of HIV infection is:",
+    "options": [
+      "detection of antibodies",
+      "virus isolation in vitro",
+      "detection of viral DNA",
+      "determining the hypersensitivity of a delayed type"
+    ],
+    "correct": "detection of antibodies"
+  },
+  {
+    "question": "Which assay is used during the serological screening testing for HIV infection?",
+    "options": [
+      "ELISA",
+      "immune electron microscopy",
+      "hemagglutination assay",
+      "neutralization test",
+      "hemagglutination inhibition assay"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "The screening testing for HIV infection includes:",
+    "options": [
+      "detection of antibodies",
+      "detection of antigens",
+      "detection of viral RNA",
+      "diagnosis of opportunistic infections",
+      "immune status evaluation"
+    ],
+    "correct": "detection of antibodies"
+  },
+  {
+    "question": "During the diagnosing procedure of HIV infection the western blot (protein immunoblot) assay involves:",
+    "options": [
+      "detection of antibodies against surface and core antigens",
+      "detection of surface and core antigens",
+      "detection of viral RNA",
+      "detection of reverse transcriptase",
+      "detection of provirus"
+    ],
+    "correct": "detection of antibodies against surface and core antigens"
+  },
+  {
+    "question": "The specific prophylaxis of HIV infection is:",
+    "options": [
+      "not invented",
+      "a live vaccine",
+      "a recombinant vaccine",
+      "donor immunoglobulins",
+      "an anti-idiotypic vaccine"
+    ],
+    "correct": "not invented"
+  },
+  {
+    "question": "The prophylaxis of HIV infection includes all these measures except:",
+    "options": [
+      "vaccination of people from risk groups",
+      "diagnosing virus carriers and infected people",
+      "fighting against drug addiction",
+      "quality and safety control of blood products",
+      "preventive educational and medical measures"
+    ],
+    "correct": "vaccination of people from risk groups"
+  },
+  {
+    "question": "The taxonomic status of HIV is:",
+    "options": [
+      "Retroviridae family, Lеntivirinae subfamily",
+      "Нерadnaviridae family, Оncovirinae subfamily",
+      "Orthomyxoviridae family, Pneumovirus genus",
+      "Paramyxoviridae family, Paramyxovirus genus",
+      "Reoviridae family, Rhinovirus genus"
+    ],
+    "correct": "Retroviridae family, Lеntivirinae subfamily"
+  },
+  {
+    "question": "The characteristic feature of HIV is:",
+    "options": [
+      "it has a viral envelope",
+      "low level of antigenic variability",
+      "it does not contain reverse transcriptase",
+      "bullet-like shape"
+    ],
+    "correct": "it has a viral envelope"
+  },
+  {
+    "question": "The characteristic feature of HIV is:",
+    "options": [
+      "high level of antigenic variability",
+      "DNA-containing",
+      "it contains neuraminidase",
+      "it has no viral envelope"
+    ],
+    "correct": "high level of antigenic variability"
+  },
+  {
+    "question": "The specific receptor on the surface of HIV viral envelope is:",
+    "options": [
+      "gp 120",
+      "gp 41",
+      "р 18",
+      "р 24"
+    ],
+    "correct": "gp 120"
+  },
+  {
+    "question": "HIV is cultured:",
+    "options": [
+      "in T-lymphocytes cell cultures",
+      "in chicken embryos",
+      "in newborn mice",
+      "in HeLa cell cultures"
+    ],
+    "correct": "in T-lymphocytes cell cultures"
+  },
+  {
+    "question": "The method used to diagnose HIV infection is:",
+    "options": [
+      "detection of antibodies against viral antigens in blood serum",
+      "isolation of the pathogen in cell cultures",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of antibodies against viral antigens in blood serum"
+  },
+  {
+    "question": "The method used to diagnose HIV infection is:",
+    "options": [
+      "detection of viral antigens in test samples",
+      "isolation of the pathogen in cell cultures",
+      "infecting susceptible laboratory animals",
+      "skin allergy tests"
+    ],
+    "correct": "detection of viral antigens in test samples"
+  },
+  {
+    "question": "Which assay is used to detect antibodies against HIV?",
+    "options": [
+      "western blot (protein immunoblot)",
+      "opsonocytophagic test",
+      "immunofluorescence",
+      "neutralization test"
+    ],
+    "correct": "western blot (protein immunoblot)"
+  },
+  {
+    "question": "The characteristic property of HIV is:",
+    "options": [
+      "it contains reverse transcriptase",
+      "it is DNA-containing",
+      "it has no viral envelope",
+      "it contains hemagglutinin"
+    ],
+    "correct": "it contains reverse transcriptase"
+  },
+  {
+    "question": "HIV attacks:",
+    "options": [
+      "the immune system organs",
+      "the nervous system",
+      "the organs of the digestive and respiratory systems",
+      "the cardiovascular system"
+    ],
+    "correct": "the immune system organs"
+  },
+  {
+    "question": "The tick-borne encephalitis virus belongs to:",
+    "options": [
+      "Flaviviridae family, Flavivirus genus",
+      "Togaviridae family, Hepacivirus genus",
+      "Flaviviridae family, Hepadnavirus genus",
+      "Orthomyxoviridae family, Pneumovirus genus"
+    ],
+    "correct": "Flaviviridae family, Flavivirus genus"
+  },
+  {
+    "question": "The biological properties of the tick-borne encephalitis virus are:",
+    "options": [
+      "complex, a spherical shape",
+      "simple, a bullet-like shape",
+      "it has no surface antigens",
+      "complex, DNA-containing"
+    ],
+    "correct": "complex, a spherical shape"
+  },
+  {
+    "question": "The genome of the tick-borne encephalitis virus is:",
+    "options": [
+      "single-stranded RNA",
+      "single-stranded DNA",
+      "double-stranded DNA",
+      "minus-strand RNA"
+    ],
+    "correct": "single-stranded RNA"
+  },
+  {
+    "question": "The tick-borne encephalitis virus is cultured in:",
+    "options": [
+      "cell cultures with a distinctive cytopathic effect",
+      "cell cultures with the formation of syncytia",
+      "in laboratory ticks with distinctive clinical manifestations",
+      "chicken embryos"
+    ],
+    "correct": "cell cultures with a distinctive cytopathic effect"
+  },
+  {
+    "question": "The viral culturing (virological method) used during the diagnosing procedure of tick-borne encephalitis involves:",
+    "options": [
+      "isolation of the virus from blood while culturing it in inoculated white mice",
+      "isolation of the virus from bile while culturing it in chicken embryos",
+      "isolation of the virus in guinea pigs",
+      "isolation of the virus from nasopharyngeal lavage samples while culturing it in inoculated white mice"
+    ],
+    "correct": "isolation of the virus from blood while culturing it in inoculated white mice"
+  },
+  {
+    "question": "The characteristic feature of the tick-borne encephalitis virus is:",
+    "options": [
+      "it is neurotropic",
+      "it is hepatotropic",
+      "airborne-droplet transmission route",
+      "the source of the infection is a sick human"
+    ],
+    "correct": "it is neurotropic"
+  },
+  {
+    "question": "The sample material used for the diagnosing procedure of tick-borne encephalitis is:",
+    "options": [
+      "blood",
+      "urine",
+      "cerebrospinal fluid",
+      "feces"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "Which assay is used for the identification of the tick-borne encephalitis virus?",
+    "options": [
+      "immunofluorescence",
+      "precipitation test",
+      "indirect hemagglutination",
+      "agglutination"
+    ],
+    "correct": "immunofluorescence"
+  },
+  {
+    "question": "Which assay is not used during the serological testing for tick-borne encephalitis?",
+    "options": [
+      "agglutination",
+      "immunofluorescence",
+      "complement fixation test",
+      "ELISA",
+      "hemagglutination inhibition"
+    ],
+    "correct": "agglutination"
+  },
+  {
+    "question": "Which assays are used for the rapid testing of tick-borne encephalitis?",
+    "options": [
+      "PCR and ELISA",
+      "hemagglutination and indirect hemagglutination",
+      "hemadsorption and radioimmunoassay",
+      "western blot (protein immunoblot) and agglutination"
+    ],
+    "correct": "PCR and ELISA"
+  },
+  {
+    "question": "Which assays are used for the serological diagnosis of tick-borne encephalitis?",
+    "options": [
+      "ELISA and complement fixation test",
+      "agglutination and indirect hemagglutination",
+      "western blot (protein immunoblot) and neutralization test",
+      "hemagglutination and precipitation test",
+      "hemadsorption and radioimmunoassay",
+      "Which assay is used to detect the antigen of the tick-borne encephalitis virus in ticks taken from the body of"
+    ],
+    "correct": "ELISA and complement fixation test"
+  },
+  {
+    "question": "patients?",
+    "options": [
+      "ELISA",
+      "indirect hemagglutination",
+      "radioimmunoassay",
+      "agglutination"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "The vector of the tick-borne encephalitis virus is:",
+    "options": [
+      "ixodid ticks",
+      "fleas",
+      "mosquitoes",
+      "sand-flies"
+    ],
+    "correct": "ixodid ticks"
+  },
+  {
+    "question": "Which preparation is used for the post-exposure prophylaxis of tick-borne encephalitis in people attacked by ticks?",
+    "options": [
+      "immunoglobulin against tick-borne encephalitis",
+      "a live vaccine against tick-borne encephalitis",
+      "an inactivated vaccine against tick-borne encephalitis",
+      "interferon"
+    ],
+    "correct": "immunoglobulin against tick-borne encephalitis"
+  },
+  {
+    "question": "The basic transmission route of the tick-borne encephalitis virus is:",
+    "options": [
+      "blood-borne",
+      "airborne-droplet",
+      "sexual",
+      "indirect contact"
+    ],
+    "correct": "blood-borne"
+  },
+  {
+    "question": "All these are the characteristic features of the Far-Eastern tick-borne encephalitis virus except:",
+    "options": [
+      "it is transmitted from human to human",
+      "transovarial transmission in ticks",
+      "it is an arbovirus",
+      "it is resistant in acidic environment"
+    ],
+    "correct": "it is transmitted from human to human"
+  },
+  {
+    "question": "The laboratory diagnosis of Far-Eastern tick-borne encephalitis includes all these procedures except:",
+    "options": [
+      "evaluation of the immune status",
+      "determination of the fourfold titer increase of Ig specific antibodies",
+      "detection of the viral RNA in blood serum and cerebrospinal fluid",
+      "detection of the viral antigen in ticks"
+    ],
+    "correct": "evaluation of the immune status"
+  },
+  {
+    "question": "The laboratory diagnosis of Far-Eastern tick-borne encephalitis includes all these procedures except:",
+    "options": [
+      "estimation of allergic reactions to ticks",
+      "detection of IgM, IgG in the course of the disease",
+      "isolation of the virus",
+      "determination of the specific antibody titer increase",
+      "detection of the viral RNA"
+    ],
+    "correct": "estimation of allergic reactions to ticks"
+  },
+  {
+    "question": "The sources of the Far-Eastern tick-borne encephalitis infection are:",
+    "options": [
+      "rodents, ticks",
+      "milk of goats and cows",
+      "sick people",
+      "convalescent people",
+      "virus carriers"
+    ],
+    "correct": "rodents, ticks"
+  },
+  {
+    "question": "All these are the properties of the tick-borne encephalitis virus except:",
+    "options": [
+      "it is hepatotropic",
+      "it is viscerotropic",
+      "it is neurotropic",
+      "capacity to cause viremia"
+    ],
+    "correct": "it is hepatotropic"
+  },
+  {
+    "question": "The active specific prevention of Far-Eastern tick-borne encephalitis implies:",
+    "options": [
+      "administration of inactivated cell-culture based vaccines",
+      "administration of immunoglobulin",
+      "wearing protective clothes and checking the body for ticks while being outdoors",
+      "using insect repellents",
+      "administration of interferon inducers (iodoantipyrine, Amixin, etc)"
+    ],
+    "correct": "administration of inactivated cell-culture based vaccines"
+  },
+  {
+    "question": "All these medical preparations are used for the treatment of Far-Eastern tick-borne encephalitis except:",
+    "options": [
+      "antibiotics",
+      "immunoglobulin",
+      "interferon",
+      "iodoantipyrine"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Which measures should be taken to prevent the tick-borne encephalitis infection?",
+    "options": [
+      "the extraction of an ixodid tick and administration of the serum",
+      "the extraction of an ixodid tick and administration of antibiotics",
+      "the extraction of an ixodid tick",
+      "the treatment of a bite wound with iodine"
+    ],
+    "correct": "the extraction of an ixodid tick and administration of the serum"
+  },
+  {
+    "question": "The diagnosing procedure of tick-borne encephalitis includes:",
+    "options": [
+      "detection of the viral antigens in blood serum by ELISA",
+      "detection of the antiviral antibodies by the neutralization test",
+      "detection of the viral antigens in cerebrospinal fluid by PCR",
+      "detection of the antiviral antibodies by the precipitation test"
+    ],
+    "correct": "detection of the viral antigens in blood serum by ELISA"
+  },
+  {
+    "question": "Which methods are used during the laboratory diagnosing procedure of tick-borne encephalitis?",
+    "options": [
+      "virological (viral culture), serological",
+      "viroscopy (virus microscopy), virological (viral culture)",
+      "virological (viral culture), skin allergy testing",
+      "serological, skin allergy testing"
+    ],
+    "correct": "virological (viral culture), serological"
+  },
+  {
+    "question": "Arboviruses can belong to all these families except:",
+    "options": [
+      "Hepadnaviridae",
+      "Flaviviridae",
+      "Togaviridae",
+      "Bunyaviridae"
+    ],
+    "correct": "Hepadnaviridae"
+  },
+  {
+    "question": "The common features of arboviruses are:",
+    "options": [
+      "complex, RNA-containing",
+      "complex, DNA-containing",
+      "simple, DNA-containing",
+      "simple, RNA-containing"
+    ],
+    "correct": "complex, RNA-containing"
+  },
+  {
+    "question": "Which one is a characteristic feature of arboviruses?",
+    "options": [
+      "they form an ecological group of viruses",
+      "they form a unified taxonomic group",
+      "the natural reservoir of the virus is a virus carrier",
+      "the disease incidence rate does not depend on the season"
+    ],
+    "correct": "they form an ecological group of viruses"
+  },
+  {
+    "question": "The characteristic feature of arboviruses is:",
+    "options": [
+      "the natural reservoir of these viruses is arthropods",
+      "the natural reservoir of these viruses is a virus carrier",
+      "the biological model used for the diagnosis is a guinea pig",
+      "they form a unified taxonomic group"
+    ],
+    "correct": "the natural reservoir of these viruses is arthropods"
+  },
+  {
+    "question": "Which viruses do not cause arboviral infections?",
+    "options": [
+      "retroviruses",
+      "reoviruses",
+      "rhabdoviruses",
+      "arenoviruses"
+    ],
+    "correct": "retroviruses"
+  },
+  {
+    "question": "The characteristic feature of arboviruses is:",
+    "options": [
+      "they are sensitive to ether",
+      "they cause a specific cytopathic effect in all cell cultures",
+      "they are sensitive to freezing",
+      "they are resistant to UV-rays"
+    ],
+    "correct": "they are sensitive to ether"
+  },
+  {
+    "question": "All these are the symptoms of the diseases caused by arboviruses except:",
+    "options": [
+      "gastroenteritis",
+      "hemorrhagic fever",
+      "encephalitis",
+      "periodic fever syndrome"
+    ],
+    "correct": "gastroenteritis"
+  },
+  {
+    "question": "The sample material used in the laboratory diagnosing procedure of arboviral infections is:",
+    "options": [
+      "blood",
+      "feces",
+      "urine",
+      "sputum"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "The basic method for the diagnosis of arboviral infections is:",
+    "options": [
+      "serological testing",
+      "viroscopy (virus microscopy)",
+      "virological (viral culture)",
+      "allergy skin testing"
+    ],
+    "correct": "serological testing"
+  },
+  {
+    "question": "All these are the properties of arboviruses except:",
+    "options": [
+      "they form a unified taxonomic group",
+      "the route of transmission is vector-borne",
+      "they form a unified ecological group",
+      "they cause the infection in newborn mice"
+    ],
+    "correct": "they form a unified taxonomic group"
+  },
+  {
+    "question": "The characteristic feature of arboviruses is:",
+    "options": [
+      "they are transmitted by different vectors",
+      "they are DNA-containing",
+      "they are simple",
+      "they all are cultured in chicken embryos"
+    ],
+    "correct": "they are transmitted by different vectors"
+  },
+  {
+    "question": "All these are characteristic features of arboviruses except:",
+    "options": [
+      "they are only human parasites",
+      "they form an ecological group",
+      "they are transmitted through the bites of arthropods",
+      "they do not die during freezing"
+    ],
+    "correct": "they are only human parasites"
+  },
+  {
+    "question": "What is the common feature of the viruses which cause arboviral infections?",
+    "options": [
+      "they cause natural focal diseases",
+      "DNA genome",
+      "they are transmitted through water",
+      "their natural reservoir is only birds"
+    ],
+    "correct": "they cause natural focal diseases"
+  },
+  {
+    "question": "All these medicinal drugs are used to treat arboviral infections except:",
+    "options": [
+      "antibiotics",
+      "immunoglobulin",
+      "interferon",
+      "iodoantipyrine"
+    ],
+    "correct": "antibiotics"
+  },
+  {
+    "question": "Arboviral infections include:",
+    "options": [
+      "hemorrhagic fevers",
+      "Poliomyelitis",
+      "sclerosing panencephalitis",
+      "rabies"
+    ],
+    "correct": "hemorrhagic fevers"
+  },
+  {
+    "question": "What can cause an arboviral infection in humans?",
+    "options": [
+      "the bite of an arthropod",
+      "the bite of an animal",
+      "an animal’s saliva which contaminates the skin",
+      "taking care of sick animals"
+    ],
+    "correct": "the bite of an arthropod"
+  },
+  {
+    "question": "Who can be the source of arboviral infections?",
+    "options": [
+      "rodents, ticks",
+      "sick people",
+      "convalescent people",
+      "virus carriers"
+    ],
+    "correct": "rodents, ticks"
+  },
+  {
+    "question": "Which assay is performed if an arboviral infection is suspected?",
+    "options": [
+      "detection of IgM by ELISA",
+      "detection of the viral antigens by the precipitation test",
+      "detection of IgG by the Wassermann test",
+      "detection of the total antibodies by the radial hemolysis assay"
+    ],
+    "correct": "detection of IgM by ELISA"
+  },
+  {
+    "question": "What is typically used for the prevention of arboviral infections?",
+    "options": [
+      "non-specific prophylaxis",
+      "vaccines",
+      "sera",
+      "bacteriophages"
+    ],
+    "correct": "non-specific prophylaxis"
+  },
+  {
+    "question": "The yellow fever virus belongs to:",
+    "options": [
+      "Flaviviridae family, Flavivirus genus",
+      "Togaviridae family, Hepacivirus genus",
+      "Flaviviridae family, Hepadnavirus genus",
+      "Orthomyxoviridae family, Pneumovirus genus"
+    ],
+    "correct": "Flaviviridae family, Flavivirus genus"
+  },
+  {
+    "question": "The biological properties of the yellow fever virus are:",
+    "options": [
+      "complex, a spherical shape",
+      "simple, a bullet-like shape",
+      "no surface antigens",
+      "complex, DNA-containing"
+    ],
+    "correct": "complex, a spherical shape"
+  },
+  {
+    "question": "The genome of the yellow fever virus contains:",
+    "options": [
+      "single-stranded RNA",
+      "single-stranded DNA",
+      "double-stranded DNA",
+      "minus-strand RNA"
+    ],
+    "correct": "single-stranded RNA"
+  },
+  {
+    "question": "The biological properties of the yellow fever virus are:",
+    "options": [
+      "icosahedral symmetry",
+      "helical symmetry",
+      "no reverse transcriptase",
+      "no viral envelope"
+    ],
+    "correct": "icosahedral symmetry"
+  },
+  {
+    "question": "The yellow fever virus is cultured:",
+    "options": [
+      "in cell cultures",
+      "in bats",
+      "in ticks",
+      "in chicken embryos"
+    ],
+    "correct": "in cell cultures"
+  },
+  {
+    "question": "The virological diagnostic method (viral culture) of yellow fever includes:",
+    "options": [
+      "isolation of the virus from blood while culturing it in inoculated white mice",
+      "isolation of the virus from bile while culturing it in chicken embryos",
+      "isolation of the virus in guinea pigs",
+      "isolation of the virus from nasopharyngeal lavage samples while culturing it in inoculated white mice"
+    ],
+    "correct": "isolation of the virus from blood while culturing it in inoculated white mice"
+  },
+  {
+    "question": "All these are the characteristic features of the yellow fever virus except:",
+    "options": [
+      "airborne-droplet transmission route",
+      "it is hepatotropic",
+      "the vectors are mosquitoes",
+      "the source of the infection is a sick person"
+    ],
+    "correct": "airborne-droplet transmission route"
+  },
+  {
+    "question": "The sample material used for the diagnosing of yellow fever is:",
+    "options": [
+      "blood",
+      "urine",
+      "cerebrospinal fluid",
+      "feces"
+    ],
+    "correct": "blood"
+  },
+  {
+    "question": "Which assay is used for the identification of the yellow fever virus?",
+    "options": [
+      "neutralization test",
+      "precipitation test",
+      "indirect hemagglutination assay",
+      "hemagglutination assay"
+    ],
+    "correct": "neutralization test"
+  },
+  {
+    "question": "Which assay is not used in the serological testing for yellow fever?",
+    "options": [
+      "agglutination assay",
+      "neutralization test",
+      "complement fixation test",
+      "ELISA",
+      "hemagglutination inhibition assay"
+    ],
+    "correct": "agglutination assay"
+  },
+  {
+    "question": "Which assay is used for the rapid testing of yellow fever?",
+    "options": [
+      "ELISA",
+      "hemagglutination assay",
+      "radioimmunoassay",
+      "western blot (protein immunoblot)"
+    ],
+    "correct": "ELISA"
+  },
+  {
+    "question": "Which assays are used during the serological testing for yellow fever?",
+    "options": [
+      "ELISA and complement fixation test",
+      "agglutination and indirect hemagglutination",
+      "western blot (protein immunoblot) and neutralization test",
+      "hemagglutination assay and precipitation test",
+      "hemadsorption and radioimmunoassay"
+    ],
+    "correct": "ELISA and complement fixation test"
+  },
+  {
+    "question": "The vector of the yellow fever virus is:",
+    "options": [
+      "mosquitoes",
+      "ixodid ticks",
+      "fleas",
+      "sandflies"
+    ],
+    "correct": "mosquitoes"
+  },
+  {
+    "question": "What is used for the prophylaxis of yellow fever?",
+    "options": [
+      "a live vaccine",
+      "immunoglobulin",
+      "an inactivated vaccine",
+      "interferon"
+    ],
+    "correct": "a live vaccine"
+  },
+  {
+    "question": "The basic transmission route of the yellow fever virus is:",
+    "options": [
+      "vector-borne",
+      "airborne-droplet",
+      "sexual",
+      "indirect contact"
+    ],
+    "correct": "vector-borne"
+  },
+  {
+    "question": "All these are the properties of the yellow fever virus except:",
+    "options": [
+      "the source of the infection is only a rodent",
+      "it is transmitted from human to human",
+      "it reproduces in mosquitoes",
+      "it is an arbovirus"
+    ],
+    "correct": "the source of the infection is only a rodent"
+  },
+  {
+    "question": "The laboratory diagnosis of yellow fever includes all these procedures except:",
+    "options": [
+      "determination of allergic reactions to mosquito bites",
+      "detection of IgM, IgG during the course of the disease",
+      "isolation of the virus",
+      "determination of the increase in the specific antibody titer"
+    ],
+    "correct": "determination of allergic reactions to mosquito bites"
+  },
+  {
+    "question": "The sources of the yellow fever infection are:",
+    "options": [
+      "monkeys, sick people",
+      "rodents",
+      "cow milk",
+      "bats"
+    ],
+    "correct": "monkeys, sick people"
+  },
+  {
+    "question": "The basic transmission route of the yellow fever virus is:",
+    "options": [
+      "mosquito bites",
+      "tick bites",
+      "drinking infected milk",
+      "drinking unboiled water"
+    ],
+    "correct": "mosquito bites"
+  },
+  {
+    "question": "Which preparation is used for the active specific prophylaxis of yellow fever?",
+    "options": [
+      "a live vaccine",
+      "an inactivated vaccine",
+      "immunoglobulin",
+      "insect repellents"
+    ],
+    "correct": "a live vaccine"
+  },
+  {
+    "question": "The rapid testing for yellow fever includes:",
+    "options": [
+      "detection of the viral antigens in blood serum by ELISA",
+      "detection of the antiviral antibodies by the neutralization test",
+      "detection of the viral antigens in cerebrospinal fluid by PCR",
+      "detection of the antiviral antibodies by the precipitation test"
+    ],
+    "correct": "detection of the viral antigens in blood serum by ELISA"
+  },
+  {
+    "question": "Which methods are used during the laboratory diagnosing procedure of yellow fever?",
+    "options": [
+      "virological (viral culture), serological",
+      "viroscopy (virus microscopy), virological (viral culture)",
+      "virological (viral culture), skin allergy testing",
+      "serological, skin allergy testing"
+    ],
+    "correct": "virological (viral culture), serological"
+  },
+  {
+    "question": "The taxonomic status of the rabies virus is:",
+    "options": [
+      "Rhabdoviridae family; Lyssavirus genus",
+      "Togaviridae family; Rubivirus genus",
+      "Parvoviridae family; Lentivirus genus",
+      "Flaviviridae family; Hepadnavirus genus"
+    ],
+    "correct": "Rhabdoviridae family; Lyssavirus genus"
+  },
+  {
+    "question": "The morphological properties of the rabies virus are:",
+    "options": [
+      "bullet-like shape; a viral envelope; helical symmetry",
+      "spherical shape; no viral envelope; icosahedral symmetry",
+      "bullet-like shape; no viral envelope; a mixed type of symmetry",
+      "spherical shape; a viral envelope; helical symmetry"
+    ],
+    "correct": "bullet-like shape; a viral envelope; helical symmetry"
+  },
+  {
+    "question": "What are the characteristic feature of the rabies virus?",
+    "options": [
+      "RNA-containing; replication occurs in the cytoplasm",
+      "DNA-containing; replication occurs in the cytoplasm",
+      "RNA-containing; replication occurs in the nucleus",
+      "DNA-containing; replication occurs in the nucleus"
+    ],
+    "correct": "RNA-containing; replication occurs in the cytoplasm"
+  },
+  {
+    "question": "The property of the rabies virus is:",
+    "options": [
+      "it produces the cytopathic effect causing the formation of intracytoplasmic inclusion bodies",
+      "it has 4 serotypes",
+      "it has 1 serotype",
+      "it produces the cytopathic effect causing the formation of intranuclear inclusion bodies"
+    ],
+    "correct": "it produces the cytopathic effect causing the formation of intracytoplasmic inclusion bodies"
+  },
+  {
+    "question": "The characteristic feature of the rabies virus is:",
+    "options": [
+      "the transmission route is direct contact",
+      "only domestic animals can be the source of infection",
+      "fecal-oral transmission route",
+      "the vectors are mosquitoes"
+    ],
+    "correct": "the transmission route is direct contact"
+  },
+  {
+    "question": "The biological property of the rabies virus is:",
+    "options": [
+      "it is neurotropic",
+      "it is cultured in chicken embryos",
+      "it causes viremia",
+      "it is transmitted through the bites of arthropods"
+    ],
+    "correct": "it is neurotropic"
+  },
+  {
+    "question": "The sample material used for the diagnosis of rabies is:",
+    "options": [
+      "submandibular salivary glands",
+      "blood",
+      "cerebrospinal fluid",
+      "sputum"
+    ],
+    "correct": "submandibular salivary glands"
+  },
+  {
+    "question": "Which methods are used for the postmortem laboratory diagnosis of rabies?",
+    "options": [
+      "immunofluorescence assay and light microscopy",
+      "serological testing (detection of antibodies) and genetic",
+      "virological (viral culture) and serological testing (detecting of antibodies)",
+      "immune electron microscopy"
+    ],
+    "correct": "immunofluorescence assay and light microscopy"
+  },
+  {
+    "question": "Which methods are used for the antemortem (while a patient is alive) laboratory diagnosis of rabies?",
+    "options": [
+      "immunofluorescence assay and virological (viral culture)",
+      "serological testing (detection of antibodies) and hemagglutination assay",
+      "virological (viral culture) and hemagglutination inhibition assay",
+      "immune electron microscopy"
+    ],
+    "correct": "immunofluorescence assay and virological (viral culture)"
+  },
+  {
+    "question": "Which preparation is used for the prevention of rabies in humans?",
+    "options": [
+      "an inactivated vaccine",
+      "a live attenuated vaccine",
+      "a subunit vaccine",
+      "specific bacteriophages"
+    ],
+    "correct": "an inactivated vaccine"
+  },
+  {
+    "question": "Babes-Negri bodies can be detected in the cells affected by:",
+    "options": [
+      "rabies virus",
+      "measles virus",
+      "Hepatitis B virus",
+      "tick-borne encephalitis virus"
+    ],
+    "correct": "rabies virus"
+  },
+  {
+    "question": "The rabies virus can be transmitted through:",
+    "options": [
+      "an animal bite",
+      "a mosquito bite",
+      "a tick bite",
+      "drinking of infected milk"
+    ],
+    "correct": "an animal bite"
+  },
+  {
+    "question": "Which specific tissues are targeted by the rabies virus?",
+    "options": [
+      "nervous tissue and submandibular salivary glands tissue",
+      "skin epithelium",
+      "intestinal epithelium",
+      "RBCs (erythrocytes)"
+    ],
+    "correct": "nervous tissue and submandibular salivary glands tissue"
+  },
+  {
+    "question": "The rabies cell-culture based vaccine contains:",
+    "options": [
+      "inactivated rabies virus",
+      "inactivated poliovirus",
+      "attenuated strains of the rabies virus",
+      "antibodies against the rabies virus"
+    ],
+    "correct": "inactivated rabies virus"
+  },
+  {
+    "question": "The characteristic feature of the rabies virus is:",
+    "options": [
+      "bullet-like shape",
+      "DNA-containing",
+      "it causes viremia",
+      "it is related to mosquitoes",
+      "it affects the gastrointestinal tract"
+    ],
+    "correct": "bullet-like shape"
+  },
+  {
+    "question": "The rhabdovirus affects:",
+    "options": [
+      "the cells of the brain",
+      "the lymphatic system of the small intestine",
+      "the immune system",
+      "the lower part of the respiratory tract"
+    ],
+    "correct": "the cells of the brain"
+  },
+  {
+    "question": "The natural reservoir of rhabdoviruses is:",
+    "options": [
+      "dogs, wolves, foxes",
+      "cattle",
+      "humans",
+      "birds"
+    ],
+    "correct": "dogs, wolves, foxes"
+  },
+  {
+    "question": "The rhabdovirus enters the human body:",
+    "options": [
+      "with the saliva of infected animals",
+      "with the feces of infected animals",
+      "with the blood of infected animals",
+      "through mosquito bites"
+    ],
+    "correct": "with the saliva of infected animals"
+  },
+  {
+    "question": "The characteristic feature of the rabies virus is:",
+    "options": [
+      "it contains RNA",
+      "it attacks the immune system",
+      "it contains DNA",
+      "it belongs to picornaviruses"
+    ],
+    "correct": "it contains RNA"
+  },
+  {
+    "question": "The fixed rabies virus is used:",
+    "options": [
+      "to prepare vaccines",
+      "for serological testing (detection of antigens)",
+      "to treat rabies",
+      "for skin allergy testing"
+    ],
+    "correct": "to prepare vaccines"
+  },
+  {
+    "question": "The vaccination against rabies is performed:",
+    "options": [
+      "0 day – 3-rd day – 7-th day – 14-th day – 28-th day – 90-th day post-exposure",
+      "once, pre-exposure",
+      "once, in case of an unfavorable epidemiological situation",
+      "0 day – 3-rd day – 7-th day – 14-th day – 28-th day – 90-th day pre-exposure"
+    ],
+    "correct": "0 day – 3-rd day – 7-th day – 14-th day – 28-th day – 90-th day post-exposure"
+  },
+  {
+    "question": "Which preparation is administered to a person who has been bitten on the head or upper torso by a rabid animal?",
+    "options": [
+      "specific gamma globulin and an inactivated cell-culture based vaccine",
+      "specific gamma globulin",
+      "specific gamma globulin and a live attenuated vaccine",
+      "only a specific rabies serum",
+      "only an inactivated cell-culture based vaccine"
+    ],
+    "correct": "specific gamma globulin and an inactivated cell-culture based vaccine"
+  },
+  {
+    "question": "The formation of these intracellular inclusion bodies is induced by the rabies virus:",
+    "options": [
+      "Babes-Negri bodies",
+      "Guarnieri bodies",
+      "Paschen bodies",
+      "Babes-Ernst bodies"
+    ],
+    "correct": "Babes-Negri bodies"
+  }
+]
